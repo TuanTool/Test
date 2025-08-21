@@ -1,0 +1,32 @@
+﻿  FrameViewer.cpp
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(51,54): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(74,22): warning C4305: '*=': truncation from 'double' to 'float'
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(81,22): warning C4305: '/=': truncation from 'double' to 'float'
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(130,28): warning C4305: '+=': truncation from 'double' to 'float'
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(137,28): warning C4305: '-=': truncation from 'double' to 'float'
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(144,26): warning C4305: '+=': truncation from 'double' to 'float'
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(151,26): warning C4305: '-=': truncation from 'double' to 'float'
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(249,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(253,15): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FrameViewer.cpp')
+  
+C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\ImageProcessing\FrameViewer.cpp(254,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FrameViewer.cpp')
+  
+  ImageProcessing.vcxproj -> C:\Users\legion\Documents\Ôn tập pv KH\VXvue Demo - Tuan\Demo\Source\x64\Debug\ImageProcessing.exe
